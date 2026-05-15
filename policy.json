@@ -1,0 +1,13 @@
+{
+  "agent_id": "agent_001",
+  "max_cpu_percent": 20,
+  "max_memory_mb": 512,
+  "max_processes": 10,
+  "network_allowed": false,
+  "allowed_paths": ["/tmp/sandbox"],
+  "forbidden_paths": ["/etc", "/usr", "/bin", "/root", "/home"],
+  "allow_sudo": false,
+  "allow_cron_write": false,
+  "output_sanitization": true,
+  "log_file": "/tmp/sandbox/agent_log.txt"
+}
